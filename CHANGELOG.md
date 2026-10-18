@@ -2,6 +2,10 @@
 
 ## [Unreleased]
 
+### Changed
+
+- Licensed under the Apache License 2.0 (`Apache-2.0`); it was MIT.
+
 ### Added
 
 - Initial project scaffold: `mix.exs` (app `:scry_test_search`, `{:scry_core, path: "../scry_core"}` + `{:scry_search, path: "../scry_search"}`, both real dependencies -- this package parses query text through `Scry.Search.parse/1` and drives `Scry.Search.Executor.run/3` directly), `.credo.exs`/`.formatter.exs`/`.tool-versions`, `AGENTS.md`/`CLAUDE.md`.
